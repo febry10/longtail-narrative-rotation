@@ -36,4 +36,4 @@ Live run 2026-12-12: Gaming rotated in fastest (+19.3% 7d, 0.7% share), Meme +12
 - [x] Live recap generated 2026-12-12 (recap/2026-12-12.md + latest.json), tests 6/6
 - [x] Demo video 62s built (docs/demo.mp4)
 - [x] Demo video uploaded to YouTube (unlisted, https://www.youtube.com/watch?v=tFKP6CHU29A), link added above + README
-- [ ] User posts demo on X, then submits on phone before 2026-12-15 23:59 UTC
+- [x] SUBMITTED 2026-12-12 23:40 WIB via user's Chrome (logged in, no login prompt): 'Submission Received!' confetti screen, button changed to 'Edit Submission', count 477 -> 479; values verified in Edit form. No confirmation number shown. Tweet Link left empty (no X post yet — can be added via Edit Submission if posted later).
