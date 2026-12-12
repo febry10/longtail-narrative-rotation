@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-12",
+  "mode": "live",
+  "generated_at": "2026-12-12T16:30:04.113Z",
+  "universe": {
+    "coins": 250,
+    "total_mcap_usd": 58791209041,
+    "stable_mcap_usd": 293557717964
+  },
+  "sol": {
+    "price_usd": 57.96,
+    "change_24h_pct": 1.69538,
+    "change_7d_pct": 4.8951
+  },
+  "sectors": [
+    {
+      "sector": "L1 & Infra",
+      "coins": 4,
+      "marketCap": 40354424437,
+      "sharePct": 68.64023566662408,
+      "change7dPct": 4.488387537280472,
+      "change24hPct": 1.74487960086845
+    },
+    {
+      "sector": "DeFi",
+      "coins": 31,
+      "marketCap": 8685621763,
+      "sharePct": 14.773674337846657,
+      "change7dPct": 9.316337982197888,
+      "change24hPct": 1.0253224428687018
+    },
+    {
+      "sector": "Other",
+      "coins": 104,
+      "marketCap": 5334777716,
+      "sharePct": 9.074107852212421,
+      "change7dPct": 4.294645378162896,
+      "change24hPct": 0.31518346692860577
+    },
+    {
+      "sector": "Meme",
+      "coins": 20,
+      "marketCap": 1514042121,
+      "sharePct": 2.5752865873946096,
+      "change7dPct": 12.881839696758805,
+      "change24hPct": 0.9847175494126363
+    },
+    {
+      "sector": "AI",
+      "coins": 10,
+      "marketCap": 1191138392,
+      "sharePct": 2.026048471242223,
+      "change7dPct": 11.336352679927137,
+      "change24hPct": 0.8243580358964788
+    },
+    {
+      "sector": "RWA",
+      "coins": 22,
+      "marketCap": 698013997,
+      "sharePct": 1.1872761393854254,
+      "change7dPct": 0.7082560216480871,
+      "change24hPct": 0.6837979448653665
+    },
+    {
+      "sector": "Gaming",
+      "coins": 6,
+      "marketCap": 431436238,
+      "sharePct": 0.7338448129194343,
+      "change7dPct": 19.336229202162198,
+      "change24hPct": -0.9939747118004029
+    },
+    {
+      "sector": "Payments",
+      "coins": 4,
+      "marketCap": 383976931,
+      "sharePct": 0.6531196368698948,
+      "change7dPct": 5.673360448427565,
+      "change24hPct": 2.5156592039354315
+    },
+    {
+      "sector": "DePIN",
+      "coins": 3,
+      "marketCap": 197777446,
+      "sharePct": 0.3364064955052605,
+      "change7dPct": 9.574060027487665,
+      "change24hPct": 0.8420816761657445
+    }
+  ],
+  "rotation": [
+    "Gaming",
+    "Meme",
+    "AI",
+    "DePIN",
+    "DeFi",
+    "Payments",
+    "L1 & Infra",
+    "Other",
+    "RWA"
+  ],
+  "top_mover_24h": {
+    "gainer": "stonk-3",
+    "change_pct": 17.1763,
+    "loser": "fight-2",
+    "loser_change_pct": -17.94273
+  },
+  "movers": {
+    "gainers": [
+      {
+        "id": "stonk-3",
+        "symbol": "stonk",
+        "name": "STONK",
+        "current_price": 0.060716,
+        "market_cap": 45977099,
+        "price_change_percentage_24h": 17.1763
+      },
+      {
+        "id": "comedian",
+        "symbol": "ban",
+        "name": "Comedian",
+        "current_price": 0.055202,
+        "market_cap": 55200207,
+        "price_change_percentage_24h": 8.44094
+      },
+      {
+        "id": "openai-republic-pre-ipo",
+        "symbol": "preopai",
+        "name": "OpenAI (Republic Pre-IPO)",
+        "current_price": 820.7,
+        "market_cap": 23866708,
+        "price_change_percentage_24h": 7.49409
+      },
+      {
+        "id": "silencio",
+        "symbol": "slc",
+        "name": "Silencio",
+        "current_price": 0.00049683,
+        "market_cap": 18298413,
+        "price_change_percentage_24h": 7.17446
+      },
+      {
+        "id": "moonbirds",
+        "symbol": "birb",
+        "name": "Moonbirds",
+        "current_price": 0.061169,
+        "market_cap": 17433067,
+        "price_change_percentage_24h": 6.7159
+      }
+    ],
+    "losers": [
+      {
+        "id": "fight-2",
+        "symbol": "fight",
+        "name": "FIGHT",
+        "current_price": 0.02890043,
+        "market_cap": 59245884,
+        "price_change_percentage_24h": -17.94273
+      },
+      {
+        "id": "portal-2",
+        "symbol": "portal",
+        "name": "Portal",
+        "current_price": 0.01888725,
+        "market_cap": 16829442,
+        "price_change_percentage_24h": -12.31833
+      },
+      {
+        "id": "unitas",
+        "symbol": "up",
+        "name": "Unitas",
+        "current_price": 0.125977,
+        "market_cap": 36323221,
+        "price_change_percentage_24h": -11.04758
+      },
+      {
+        "id": "bless-2",
+        "symbol": "bless",
+        "name": "Bless",
+        "current_price": 0.01278326,
+        "market_cap": 23542499,
+        "price_change_percentage_24h": -9.86269
+      },
+      {
+        "id": "woo-network",
+        "symbol": "woo",
+        "name": "WOO",
+        "current_price": 0.01169594,
+        "market_cap": 21712266,
+        "price_change_percentage_24h": -9.02022
+      }
+    ]
+  },
+  "thread": [
+    "🧵 Solana Narrative Rotation — 2026-12-12\n\nMoney rotated into Gaming this week (+19.3% 7d, 0.7% of Solana non-stable mcap). Full recap 👇",
+    "📊 Sector shares (Solana universe, $58.79B ex-stables):\nGaming: 0.7% (+19.3%)\nMeme: 2.6% (+12.9%)\nAI: 2.0% (+11.3%)\nDePIN: 0.3% (+9.6%)",
+    "🔄 Rotation leaderboard 7d:\n1. Gaming +19.3%\n2. Meme +12.9%\n3. AI +11.3%\nSlowest: RWA +0.7%",
+    "🚀 Biggest 24h gainer: $STONK +17.2% at $0.0607 ($46.0M mcap)",
+    "📉 Biggest 24h loser: $FIGHT -17.9% at $0.0289 ($59.2M mcap)",
+    "SOL itself: $57.96 (+4.9% 7d). Narrative ≠ advice — rotation is descriptive, not a signal. Data by CoinGecko."
+  ],
+  "attribution": "Data by CoinGecko"
+}

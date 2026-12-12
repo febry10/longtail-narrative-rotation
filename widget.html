@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Narrative Rotation — sector card</title>
+<style>body{margin:0;font-family:system-ui,sans-serif;background:#171b2e;color:#e8eaf2}.card{padding:1rem 1.2rem}.card h2{margin:.1rem 0;font-size:1.1rem}.big{font-size:1.6rem;font-weight:700}.muted{color:#9aa3b8;font-size:.85rem}.up{color:#14f195}.down{color:#ff6b6b}a{color:#14f195}</style>
+</head>
+<body>
+<div class="card">
+  <h2 id="title">Solana Narrative Rotation</h2>
+  <div class="big" id="headline">Loading…</div>
+  <p class="muted" id="detail"></p>
+  <p class="muted">Data by <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a></p>
+</div>
+<script>
+// Same classification as index.html / src/rotate.mjs (single-sector view).
+const STABLE = new Set(["tether","usd-coin","usds","ethena-usde","global-dollar","hashnote-usyc","paypal-usd","ondo-us-dollar-yield","blackrock-usd-institutional-digital-liquidity-fund","usd1-wlfi","pax-gold","wrapped-bitcoin","coinbase-wrapped-btc","frax","dai","first-digital-usd","true-usd","usdgo","open-usd","ethena-staked-usde","syrupusdc","susdai","usdtb","ousg","eurc","societe-generale-forge-eurcv","ausd","cash-4","allunity-chf","re-protocol-reusd","usx","apxusd","sofiusd","usd-coin-wormhole","tether-wormhole","solv-protocol-solvbtc-bbn","solv-btc","ignition-fbtc","lombard-staked-btc","gate-wrapped-btc","tbtc","wrapped-solana","jito-staked-sol","binance-staked-sol","drift-staked-sol","jupiter-staked-sol","dfdv-staked-sol","superstate-short-duration-us-government-securities-fund-ustb","janus-henderson-anemoy-aaa-clo-fund","onyc","hastra-wrapped-ylds","hastra-prime","nest-blackopal-liquidstone-ii-vault","nopal","payfi-strategy-token-usdc","pstusdc"]);
+const ID_SECTOR = {"render-token":"AI","grass":"AI","virtual-protocol":"AI","nosana":"AI","bittensor":"AI","helium":"DePIN","geodnet":"DePIN","hivemapper":"DePIN","zebec-network":"Payments","ondo-finance":"RWA","mantra-dao":"RWA","pendle":"RWA","dogwifcoin":"Meme","bonk":"Meme","official-trump":"Meme","pudgy-penguins":"Meme","spx6900":"Meme","popcat":"Meme","fartcoin":"Meme","star-atlas":"Gaming","immutable-x":"Gaming","gala":"Gaming","jupiter-exchange-solana":"DeFi","raydium":"DeFi","aave":"DeFi","ethena":"DeFi","pump-fun":"DeFi","pancakeswap-token":"DeFi","injective-protocol":"DeFi","solana":"L1 & Infra","chainlink":"L1 & Infra","pyth-network":"L1 & Infra"};
+const KW = [[/ai\b|agent|neural|compute|gpu/i,"AI"],[/depin|sensor|mapping|bandwidth|storage/i,"DePIN"],[/pay|remit|checkout|card/i,"Payments"],[/treasury|t-bill|tokenized|credit|bond|fund/i,"RWA"],[/meme|doge|pepe|cat|frog|trump|penguin|inu|bonk|wif|ponke/i,"Meme"],[/game|gaming|play|metaverse|arena/i,"Gaming"],[/swap|dex|lend|borrow|yield|stake|perp|amm|liquidity|vault|finance/i,"DeFi"]];
+function classify(c){ if(STABLE.has(c.id)) return "Stablecoins & Wrapped"; if(ID_SECTOR[c.id]) return ID_SECTOR[c.id]; const h=c.id+" "+(c.name||""); for(const [re,s] of KW) if(re.test(h)) return s; return "Other"; }
+const fmtUsd=v=>v>=1e9?"$"+(v/1e9).toFixed(2)+"B":v>=1e6?"$"+(v/1e6).toFixed(1)+"M":"$"+Math.round(v).toLocaleString();
+const fmtPct=v=>(v>=0?"+":"")+v.toFixed(1)+"%";
+const sector = (new URLSearchParams(location.search).get("sector") || "AI").trim();
+async function renderSector(o, total, label){
+  document.getElementById("title").textContent = sector+" — Solana Narrative Rotation";
+  if(!o){ document.getElementById("headline").textContent="No data for sector “"+sector+"”"; document.getElementById("detail").textContent="Try AI, DePIN, Payments, RWA, Meme, Gaming, DeFi, L1 & Infra, Other."; return; }
+  const d7=o.mcap?o.w7/o.mcap:0, d24=o.mcap?o.w24/o.mcap:0;
+  document.getElementById("headline").innerHTML = sector+" <span class='"+(d7>=0?"up":"down")+"'>"+fmtPct(d7)+" 7d</span>";
+  document.getElementById("detail").textContent = o.coins+" coins · "+fmtUsd(o.mcap)+" mcap · "+(o.mcap/total*100).toFixed(1)+"% of Solana universe (ex-stables) · "+fmtPct(d24)+" 24h · "+label;
+}
+async function load(){
+  try {
+    const res = await fetch("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&order=market_cap_desc&per_page=250&page=1&sparkline=false&price_change_percentage=24h,7d");
+    if(!res.ok) throw new Error("CoinGecko HTTP "+res.status);
+    const coins = await res.json();
+    let total=0; const by=new Map();
+    for(const c of coins){ const m=c.market_cap||0; const s=classify(c); if(s==="Stablecoins & Wrapped") continue; total+=m;
+      const o=by.get(s)||{coins:0,mcap:0,w7:0,w24:0}; o.coins++; o.mcap+=m; o.w7+=m*(c.price_change_percentage_7d_in_currency||0); o.w24+=m*(c.price_change_percentage_24h||0); by.set(s,o); }
+    renderSector(by.get(sector), total, new Date().toLocaleDateString());
+  } catch(e) {
+    try {
+      const snap=await (await fetch("recap/latest.json")).json();
+      const s=snap.sectors.find((x)=>x.sector===sector);
+      renderSector(s ? {coins:s.coins,mcap:s.marketCap,w7:s.change7dPct*s.marketCap,w24:s.change24hPct*s.marketCap} : null, snap.universe.total_mcap_usd, "snapshot "+snap.date);
+    } catch(e2) {
+      document.getElementById("headline").textContent="Live data unavailable"; document.getElementById("detail").textContent=e.message+" — Data by CoinGecko";
+    }
+  }
+}
+load();
+</script>
+</body>
+</html>
