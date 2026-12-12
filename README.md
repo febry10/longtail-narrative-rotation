@@ -59,7 +59,7 @@ Sectors: `AI`, `DePIN`, `Payments`, `RWA`, `Meme`, `Gaming`, `DeFi`, `L1 & Infra
 
 ## Demo video
 
-`docs/demo.mp4` (62 seconds, English voiceover) — walks through the dashboard, the 2026-12-12 rotation (Gaming +19.3% 7d, Meme +12.9%, AI +11.3%, RWA slowest +0.7%), the biggest movers ($STONK +17.2%, $FIGHT −17.9%), the recap generator, and the embeddable widget. YouTube link: *(to be added after upload)*.
+`docs/demo.mp4` (62 seconds, English voiceover) — walks through the dashboard, the 2026-12-12 rotation (Gaming +19.3% 7d, Meme +12.9%, AI +11.3%, RWA slowest +0.7%), the biggest movers ($STONK +17.2%, $FIGHT −17.9%), the recap generator, and the embeddable widget. YouTube link: https://www.youtube.com/watch?v=tFKP6CHU29A (Unlisted, 62s, channel @FebriYudila3366).
 
 ## Screenshots
 
