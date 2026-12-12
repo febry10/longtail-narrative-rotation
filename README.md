@@ -57,6 +57,10 @@ Attribution **"Data by CoinGecko"** appears on the dashboard, the widget, every 
 
 Sectors: `AI`, `DePIN`, `Payments`, `RWA`, `Meme`, `Gaming`, `DeFi`, `L1 & Infra`, `Other`. Full dashboard embed: same iframe pointing at `index.html` with a larger height.
 
+## Demo video
+
+`docs/demo.mp4` (62 seconds, English voiceover) — walks through the dashboard, the 2026-12-12 rotation (Gaming +19.3% 7d, Meme +12.9%, AI +11.3%, RWA slowest +0.7%), the biggest movers ($STONK +17.2%, $FIGHT −17.9%), the recap generator, and the embeddable widget. YouTube link: *(to be added after upload)*.
+
 ## Screenshots
 
 - `docs/screenshot-dashboard.png` — dashboard render of the live 2026-12-12 run. Note: headless Chrome in this VM cannot reach api.coingecko.com directly (egress goes through an authenticated proxy the browser doesn't use), so the capture shows the dashboard's honest fallback: it renders `recap/latest.json` from the live run and labels it "Snapshot 2026-12-12". In a normal browser the same page fetches live and labels itself "Live".
