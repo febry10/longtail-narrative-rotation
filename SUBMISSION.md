@@ -26,7 +26,7 @@ The universe is the Solana-ecosystem category on CoinGecko (top 250 by market ca
 **Team members' X handles:**
 @NarutoU53719515
 
-**Tweet Link:** (fill after posting the demo/announcement on X)
+**Tweet Link:** https://x.com/NarutoU53719515/status/2131802928944152706 (posted 2026-12-13 by Luxyva from @NarutoU53719515; filled into submission via Edit Submission, verified, toast 'Submission updated successfully')
 
 **Anything Else:**
 Live run 2026-12-12: Gaming rotated in fastest (+19.3% 7d, 0.7% share), Meme +12.9%, AI +11.3%, RWA slowest +0.7%; SOL $57.96 (+4.9% 7d); universe $58.79B non-stable across 250 coins. Tests 6/6 passing, zero dependencies, Node >= 18, fixture mode included. Descriptive only, not financial advice; limitations documented in README.
@@ -36,4 +36,4 @@ Live run 2026-12-12: Gaming rotated in fastest (+19.3% 7d, 0.7% share), Meme +12
 - [x] Live recap generated 2026-12-12 (recap/2026-12-12.md + latest.json), tests 6/6
 - [x] Demo video 62s built (docs/demo.mp4)
 - [x] Demo video uploaded to YouTube (unlisted, https://www.youtube.com/watch?v=tFKP6CHU29A), link added above + README
-- [x] SUBMITTED 2026-12-12 23:40 WIB via user's Chrome (logged in, no login prompt): 'Submission Received!' confetti screen, button changed to 'Edit Submission', count 477 -> 479; values verified in Edit form. No confirmation number shown. Tweet Link left empty (no X post yet — can be added via Edit Submission if posted later).
+- [x] SUBMITTED 2026-12-12 23:40 WIB via user's Chrome (logged in, no login prompt): 'Submission Received!' confetti screen, button changed to 'Edit Submission', count 477 -> 479; values verified in Edit form. No confirmation number shown. Tweet Link now filled: https://x.com/NarutoU53719515/status/2131802928944152706.
